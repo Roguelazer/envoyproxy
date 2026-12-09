@@ -151,9 +151,9 @@ checksum = "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c"
 
 [[package]]
 name = "cc"
-version = "1.12.0"
+version = "1.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "95e45cf2980b2d467be49a9ed942c9179b701063a7ca3d037de7ee9bd67f8d66"
+checksum = "53b4e5299ae8fd0d9e848f3efafd5b4feed729b8c731df9d62375cb1efdc3f4e"
 dependencies = [
  "find-msvc-tools",
  "shlex",
@@ -310,9 +310,9 @@ checksum = "da7c62ceae207dd37ea5b845da6a0696c799f85e97da1ab5b7910be3c1c80223"
 
 [[package]]
 name = "find-msvc-tools"
-version = "0.1.16"
+version = "0.1.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3e44f110d1777dc6559a51e7d45083945ded4f1bf3305494350f693b6d20b9c8"
+checksum = "f35b0b9b788e7109a8eb0607f5c8a13495edee3ef8e246f60f0664a7cd25b277"
 
 [[package]]
 name = "fnv"
@@ -1068,18 +1068,19 @@ dependencies = [
 
 [[package]]
 name = "rustfs-mimalloc"
-version = "0.7.5"
+version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d4775cf1923dc0d597f0c87b8cf510a75ac9e0a535b7bbc4fd6421c73906c9b2"
+checksum = "75d37ee20ffc25ce4f25051be32fd2d736ee6a4625ff69cccbf7b1eb931aaf03"
 dependencies = [
  "rustfs-mimalloc-sys",
+ "rustversion",
 ]
 
 [[package]]
 name = "rustfs-mimalloc-sys"
-version = "0.7.6"
+version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a777d2a90e549f4447d45257e6c3d4a01b41e35f398a7390b174401ea5dbf49e"
+checksum = "fad89b8a01289986170f59f006bcf4c40d63cc3ff0dbc322dc0998bc54a4f7d1"
 dependencies = [
  "cc",
 ]
